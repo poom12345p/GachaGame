@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ed7404754b2fe0f4fa38e1b19c5299ac, type: 3}
+  m_Name: ItemDatabase
+  m_EditorClassIdentifier: 
+  items:
+    _serializedList:
+    - Key: Gold_Staff
+      Value: {fileID: 11400000, guid: ea00900de2a2a0c4984d8266ecf1e90f, type: 2}
+    - Key: Gold_Sword
+      Value: {fileID: 11400000, guid: 057604634d4c1124aa0991244d62696b, type: 2}
+    - Key: Iron_Shield
+      Value: {fileID: 11400000, guid: 40e23f8dab3b5d04eb789fdd76eb7a05, type: 2}
+    - Key: Sliver_Sword
+      Value: {fileID: 11400000, guid: 475d20d967bdabe4fb3d87bd11980113, type: 2}
+    - Key: Sliver_Spear
+      Value: {fileID: 11400000, guid: afba5a6374489dd43a10b932953454ba, type: 2}
+    - Key: Cape
+      Value: {fileID: 11400000, guid: 6f3b1d923c0ba894586b962c11b8dd2f, type: 2}
+    - Key: Sneaker
+      Value: {fileID: 11400000, guid: 88262d85f00596348a802df3f2ac044c, type: 2}
+    - Key: Wood_Ring
+      Value: {fileID: 11400000, guid: 1cc0a0ab7208fcf4493aef61d5bb874c, type: 2}
+    - Key: Wood_Staff
+      Value: {fileID: 11400000, guid: ff08d031d0ea383489e0fc4be09d263f, type: 2}
+    - Key: Arrow
+      Value: {fileID: 11400000, guid: 7892fbdd944d4204aad6d9e56d1b5f98, type: 2}
+    - Key: Book
+      Value: {fileID: 11400000, guid: 9f6cb866d366c95448461ffe61b2dd93, type: 2}
+    - Key: Glasses
+      Value: {fileID: 11400000, guid: 3f47223534e222247ab32bec9c42e521, type: 2}
+    - Key: Gold_Dust
+      Value: {fileID: 11400000, guid: c2ab8926f95665d49a42b31d0f5cc8d7, type: 2}
+    - Key: Rock
+      Value: {fileID: 11400000, guid: 4d34cacfbdc688542bd756f01aa4dfa3, type: 2}
+    - Key: Clover
+      Value: {fileID: 11400000, guid: 4337c7e650f5e874fa421403258f8b6b, type: 2}
+    - Key: Feather
+      Value: {fileID: 11400000, guid: cb4a8e1874b92bb4a82e78ddd2bda2a7, type: 2}
+    - Key: Fish
+      Value: {fileID: 11400000, guid: 43e245ff010b7214cb968159dd1a622b, type: 2}
+    - Key: Leaf
+      Value: {fileID: 11400000, guid: 62cd799caf6f5564080c3a54d9c06b2b, type: 2}
+    - Key: Gacha_Coupon
+      Value: {fileID: 11400000, guid: 842d62138adb9c54e93b30f476eee007, type: 2}
